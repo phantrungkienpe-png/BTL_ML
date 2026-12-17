@@ -1,0 +1,35 @@
+﻿feature,importance,kept
+numeric__avg_store_spend,0.27693206085275535,True
+numeric__spend_gap,0.09750503937575641,True
+numeric__spend_sum,0.09535009949382607,True
+numeric__spend_balance,0.0859073684593294,True
+numeric__avg_online_spend,0.03767549833101733,True
+numeric__need_touch_feel_score,0.03482120338762753,True
+numeric__tech_savvy_score,0.02746732739645946,True
+numeric__activity_gap,0.026792663900063143,True
+numeric__online_order_share,0.026715203156827384,True
+numeric__monthly_online_orders,0.023372361368066384,True
+numeric__daily_internet_hours,0.021968914422487537,True
+numeric__monthly_income,0.021455674990319452,True
+numeric__social_media_hours,0.019437452701662233,True
+numeric__age,0.01742499612360978,True
+numeric__online_payment_trust_score,0.017113231693000344,True
+numeric__monthly_store_visits,0.015444578396763532,True
+numeric__product_availability_online,0.013801281402734384,True
+numeric__impulse_buying_score,0.013600885320603535,True
+numeric__smartphone_usage_years,0.013293040917029288,True
+numeric__brand_loyalty_score,0.012687632579049082,True
+numeric__free_return_importance,0.0124121923301683,True
+numeric__environmental_awareness,0.01229709757949629,True
+numeric__return_frequency,0.01229475439373505,True
+numeric__time_pressure_level,0.01203983591043401,True
+numeric__delivery_fee_sensitivity,0.012021166960410895,True
+numeric__discount_sensitivity,0.011665711881672104,True
+numeric__avg_delivery_days,0.010412620689332502,True
+categorical__city_tier_Tier 2,0.0030736260610271277,False
+categorical__gender_Male,0.002997986583410034,False
+categorical__gender_Female,0.002921076411069438,False
+categorical__gender_Other,0.00282941092515434,False
+categorical__city_tier_Tier 3,0.002799107799249138,False
+categorical__city_tier_Tier 1,0.0024802402854517836,False
+numeric__active_both,0.0009886579204013367,False
