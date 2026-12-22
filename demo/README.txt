@@ -10,21 +10,23 @@ Mở thư mục demo trong File Explorer và nhấp đúp Mo-demo.bat. Ứng d�
 mở trong trình duyệt mặc định. Giữ cửa sổ Streamlit mở trong lúc sử dụng
 và đóng cửa sổ đó khi muốn dừng demo.
 
-Tệp Mo-demo.bat dùng .venv trong thư mục demo hoặc .venv của thư mục ML.
+Tệp Mo-demo.bat tự tìm .venv trong thư mục demo hoặc .venv ở thư mục gốc repo.
 Nếu máy chưa có môi trường và các thư viện cần thiết, xem hướng dẫn bên dưới.
 
-Chạy bằng môi trường .venv hiện có
+Chạy bằng môi trường .venv ở thư mục gốc repo
 
-Mở PowerShell tại thư mục ML, rồi chạy:
+Mở PowerShell tại thư mục gốc của repo (nơi chứa dataset.csv và results_nhom20),
+dùng Python 3.14 và chạy:
 
-    Set-Location 'BTL\BTL-Machine-Learning-main\demo'
-    ..\..\..\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
+    python -m venv .venv
+    .\.venv\Scripts\python.exe -m pip install -r demo\requirements.txt
+    Set-Location demo
+    ..\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
 
-Nếu môi trường còn thiếu thư viện, cài bằng lệnh sau ngay trong thư mục demo:
+(Nếu đã tạo .venv từ trước khi chạy notebook, chỉ cần bỏ qua dòng python -m venv .venv.)
 
-    ..\..\..\.venv\Scripts\python.exe -m pip install -r requirements.txt
-
-Nếu cần tạo môi trường mới, mở PowerShell tại thư mục demo rồi chạy với Python 3.14:
+Nếu muốn tạo môi trường riêng trong thư mục demo, mở PowerShell tại thư mục demo
+rồi chạy với Python 3.14:
 
     python -m venv .venv
     .\.venv\Scripts\python.exe -m pip install -r requirements.txt

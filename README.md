@@ -32,7 +32,7 @@ Giữ [dataset.csv](dataset.csv) cạnh [IT3190_Nhom20.ipynb](IT3190_Nhom20.ipyn
 
 ## Chạy demo Streamlit
 
-Khi có thư mục `demo/` ở gốc repo, chạy từ PowerShell tại thư mục gốc:
+Mở PowerShell tại thư mục gốc của repo (nếu chưa tạo `.venv` ở bước trên thì chạy `python -m venv .venv` với Python 3.14 trước), sau đó chạy:
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r demo\requirements.txt
@@ -40,4 +40,4 @@ Set-Location demo
 ..\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
 ```
 
-Mở địa chỉ Streamlit in trong terminal. Chọn hồ sơ mẫu, sửa số đơn online, lượt ghé cửa hàng hoặc mức chi ở hai kênh, rồi bấm **Dự đoán**. Demo tính sáu đặc trưng tự tạo và trả về nhãn bằng pipeline D. Ứng dụng đọc `metadata.json`, `pipeline_D.joblib` và `test_results.csv` trong `results_nhom20/`.
+Trên Windows, sau khi đã cài thư viện vào `.venv`, bạn cũng có thể mở nhanh bằng cách nhấp đúp [demo/Mo-demo.bat](demo/Mo-demo.bat). Mở địa chỉ Streamlit in trong terminal, chọn hồ sơ mẫu, sửa số đơn online, lượt ghé cửa hàng hoặc mức chi ở hai kênh, rồi bấm **Dự đoán**. Demo tính sáu đặc trưng tự tạo và trả về nhãn bằng pipeline D. Ứng dụng đọc `metadata.json`, `pipeline_D.joblib` và `test_results.csv` trong `results_nhom20/`. Xem thêm chi tiết và ví dụ trình bày tại [demo/README.txt](demo/README.txt).

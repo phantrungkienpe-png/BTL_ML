@@ -4,6 +4,7 @@ title IT3190 - Nhom 20 - Demo Streamlit
 pushd "%~dp0" || exit /b 1
 
 set "DEMO_PYTHON=.venv\Scripts\python.exe"
+if not exist "%DEMO_PYTHON%" set "DEMO_PYTHON=..\.venv\Scripts\python.exe"
 if not exist "%DEMO_PYTHON%" set "DEMO_PYTHON=..\..\..\.venv\Scripts\python.exe"
 if not exist "%DEMO_PYTHON%" (
     echo Khong tim thay moi truong Python .venv. Xem README.txt de cai dat.
