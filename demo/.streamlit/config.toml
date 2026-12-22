@@ -1,0 +1,25 @@
+[theme]
+base = "light"
+primaryColor = "#10604E"
+backgroundColor = "#FCFDFB"
+secondaryBackgroundColor = "#EFF5F1"
+textColor = "#182D27"
+borderColor = "#C4D4CB"
+linkColor = "#10604E"
+font = "sans-serif"
+baseFontSize = 17
+headingFontSizes = ["2.55rem", "1.45rem", "1.1rem", "1rem", "0.9rem", "0.8rem"]
+headingFontWeights = [700, 650, 650, 600, 600, 600]
+metricValueFontSize = "1.85rem"
+metricValueFontWeight = 650
+baseRadius = "0.75rem"
+buttonRadius = "0.6rem"
+paddingTop = "0.75rem"
+paddingBottom = "2rem"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "127.0.0.1"
+headless = true
